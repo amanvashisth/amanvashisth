@@ -50,7 +50,7 @@ My long-term goal is to contribute to AI research by building intelligent system
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="45" alt="NumPy"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="45" alt="Pandas"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="45" alt="Matplotlib"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg" height="45" alt="Seaborn"/>
+  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" height="45" alt="Seaborn"/>
   <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" height="45" alt="Scikit-learn"/>
   <img src="https://images.plot.ly/logo/new-branding/plotly-logomark.png" height="45" alt="Plotly"/>
 </p>
